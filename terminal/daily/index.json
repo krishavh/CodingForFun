@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "Mole Mash: Whack the garden intruders before time runs out",
+    "file": "terminal/daily/2026_11_29_mole_mash_whack_the_garden_intruders_before_time_runs_out.py",
+    "public_file": "daily/2026_11_29_mole_mash_whack_the_garden_intruders_before_time_runs_out.py"
+  },
+  {
     "date": "2026-11-28",
     "title": "Moth Lantern: Catch the fireflies, dodge the bites",
     "file": "terminal/daily/2026_11_28_moth_lantern_catch_the_fireflies_dodge_the_bites.py",
