@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-11-30 — Comet Courier: Deliver parcels before fuel runs out (`terminal/daily/2026_11_30_comet_courier_deliver_parcels_before_fuel_runs_out.py`)
+Latest: 2026-12-01 — Rust Radio: Tune the dial to find the signal (`terminal/daily/2026_12_01_rust_radio_tune_the_dial_to_find_the_signal.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->
