@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-01 — Rust Radio: Tune the dial to find the signal (`terminal/daily/2026_12_01_rust_radio_tune_the_dial_to_find_the_signal.py`)
+Latest: 2026-12-02 — Bubble Tea Truck: Serve the orders before the queue boils over (`terminal/daily/2026_12_02_bubble_tea_truck_serve_the_orders_before_the_queue_boils_over.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->

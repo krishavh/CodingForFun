@@ -1,3 +1,4 @@
+- **2026-12-02** — Bubble Tea Truck: Serve the orders before the queue boils over — `terminal/daily/2026_12_02_bubble_tea_truck_serve_the_orders_before_the_queue_boils_over.py`
 - **2026-12-01** — Rust Radio: Tune the dial to find the signal — `terminal/daily/2026_12_01_rust_radio_tune_the_dial_to_find_the_signal.py`
 - **2026-11-30** — Comet Courier: Deliver parcels before fuel runs out — `terminal/daily/2026_11_30_comet_courier_deliver_parcels_before_fuel_runs_out.py`
 - **2026-11-29** — Mole Mash: Whack the garden intruders before time runs out — `terminal/daily/2026_11_29_mole_mash_whack_the_garden_intruders_before_time_runs_out.py`
