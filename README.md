@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-02 — Bubble Tea Truck: Serve the orders before the queue boils over (`terminal/daily/2026_12_02_bubble_tea_truck_serve_the_orders_before_the_queue_boils_over.py`)
+Latest: 2026-12-03 — Bee Line: Pollen run before the birds get you (`terminal/daily/2026_12_03_bee_line_pollen_run_before_the_birds_get_you.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->
