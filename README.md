@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-03 — Bee Line: Pollen run before the birds get you (`terminal/daily/2026_12_03_bee_line_pollen_run_before_the_birds_get_you.py`)
+Latest: 2026-12-04 — Fog Harbor: Send the light beam home before the fog swallows it (`terminal/daily/2026_12_04_fog_harbor_send_the_light_beam_home_before_the_fog_swallows_it.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->

@@ -1,3 +1,4 @@
+- **2026-12-04** — Fog Harbor: Send the light beam home before the fog swallows it — `terminal/daily/2026_12_04_fog_harbor_send_the_light_beam_home_before_the_fog_swallows_it.py`
 - **2026-12-03** — Bee Line: Pollen run before the birds get you — `terminal/daily/2026_12_03_bee_line_pollen_run_before_the_birds_get_you.py`
 - **2026-12-02** — Bubble Tea Truck: Serve the orders before the queue boils over — `terminal/daily/2026_12_02_bubble_tea_truck_serve_the_orders_before_the_queue_boils_over.py`
 - **2026-12-01** — Rust Radio: Tune the dial to find the signal — `terminal/daily/2026_12_01_rust_radio_tune_the_dial_to_find_the_signal.py`
