@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "Mole Mine: Dig the tunnel to the golden nugget before the dirt runs out",
+    "file": "terminal/daily/2026_12_05_mole_mine_dig_the_tunnel_to_the_golden_nugget_before_the_dirt_runs_ou.py",
+    "public_file": "daily/2026_12_05_mole_mine_dig_the_tunnel_to_the_golden_nugget_before_the_dirt_runs_ou.py"
+  },
+  {
     "date": "2026-12-04",
     "title": "Fog Harbor: Send the light beam home before the fog swallows it",
     "file": "terminal/daily/2026_12_04_fog_harbor_send_the_light_beam_home_before_the_fog_swallows_it.py",

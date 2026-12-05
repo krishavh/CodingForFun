@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-04 — Fog Harbor: Send the light beam home before the fog swallows it (`terminal/daily/2026_12_04_fog_harbor_send_the_light_beam_home_before_the_fog_swallows_it.py`)
+Latest: 2026-12-05 — Mole Mine: Dig the tunnel to the golden nugget before the dirt runs out (`terminal/daily/2026_12_05_mole_mine_dig_the_tunnel_to_the_golden_nugget_before_the_dirt_runs_ou.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->
