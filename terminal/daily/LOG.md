@@ -1,3 +1,4 @@
+- **2026-12-06** — Ice Cavern: Slide the frozen pond to eat every fish before the bear wakes — `terminal/daily/2026_12_06_ice_cavern_slide_the_frozen_pond_to_eat_every_fish_before_the_bear_wa.py`
 - **2026-12-05** — Mole Mine: Dig the tunnel to the golden nugget before the dirt runs out — `terminal/daily/2026_12_05_mole_mine_dig_the_tunnel_to_the_golden_nugget_before_the_dirt_runs_ou.py`
 - **2026-12-04** — Fog Harbor: Send the light beam home before the fog swallows it — `terminal/daily/2026_12_04_fog_harbor_send_the_light_beam_home_before_the_fog_swallows_it.py`
 - **2026-12-03** — Bee Line: Pollen run before the birds get you — `terminal/daily/2026_12_03_bee_line_pollen_run_before_the_birds_get_you.py`
