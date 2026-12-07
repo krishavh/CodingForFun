@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-06 — Ice Cavern: Slide the frozen pond to eat every fish before the bear wakes (`terminal/daily/2026_12_06_ice_cavern_slide_the_frozen_pond_to_eat_every_fish_before_the_bear_wa.py`)
+Latest: 2026-12-07 — Aqueduct Garden: Spin the aqueduct tiles to water every flower bed (`terminal/daily/2026_12_07_aqueduct_garden_spin_the_aqueduct_tiles_to_water_every_flower_bed.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->
