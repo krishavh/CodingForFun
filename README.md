@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-09 — Taper Tower: Stack swaying candles into a tower that reaches for the dark (`terminal/daily/2026_12_09_taper_tower_stack_swaying_candles_into_a_tower_that_reaches_for_the_d.py`)
+Latest: 2026-12-10 — Glow Bloom: Wake every coral polyp on the reef by touching one at a time (`terminal/daily/2026_12_10_glow_bloom_wake_every_coral_polyp_on_the_reef_by_touching_one_at_a_ti.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->

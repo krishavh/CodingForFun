@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "Glow Bloom: Wake every coral polyp on the reef by touching one at a time",
+    "file": "terminal/daily/2026_12_10_glow_bloom_wake_every_coral_polyp_on_the_reef_by_touching_one_at_a_ti.py",
+    "public_file": "daily/2026_12_10_glow_bloom_wake_every_coral_polyp_on_the_reef_by_touching_one_at_a_ti.py"
+  },
+  {
     "date": "2026-12-09",
     "title": "Taper Tower: Stack swaying candles into a tower that reaches for the dark",
     "file": "terminal/daily/2026_12_09_taper_tower_stack_swaying_candles_into_a_tower_that_reaches_for_the_d.py",

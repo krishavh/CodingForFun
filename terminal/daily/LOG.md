@@ -1,3 +1,4 @@
+- **2026-12-10** — Glow Bloom: Wake every coral polyp on the reef by touching one at a time — `terminal/daily/2026_12_10_glow_bloom_wake_every_coral_polyp_on_the_reef_by_touching_one_at_a_ti.py`
 - **2026-12-09** — Taper Tower: Stack swaying candles into a tower that reaches for the dark — `terminal/daily/2026_12_09_taper_tower_stack_swaying_candles_into_a_tower_that_reaches_for_the_d.py`
 - **2026-12-08** — Lantern Festival: Light every lantern before the night runs out — `terminal/daily/2026_12_08_lantern_festival_light_every_lantern_before_the_night_runs_out.py`
 - **2026-12-07** — Aqueduct Garden: Spin the aqueduct tiles to water every flower bed — `terminal/daily/2026_12_07_aqueduct_garden_spin_the_aqueduct_tiles_to_water_every_flower_bed.py`
