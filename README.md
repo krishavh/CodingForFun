@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-10 — Glow Bloom: Wake every coral polyp on the reef by touching one at a time (`terminal/daily/2026_12_10_glow_bloom_wake_every_coral_polyp_on_the_reef_by_touching_one_at_a_ti.py`)
+Latest: 2026-12-11 — Signal Rain: Catch falling fragments in their matching buffer lanes (`terminal/daily/2026_12_11_signal_rain_catch_falling_fragments_in_their_matching_buffer_lanes.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->

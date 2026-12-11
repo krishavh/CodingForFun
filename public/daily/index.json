@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "Signal Rain: Catch falling fragments in their matching buffer lanes",
+    "file": "terminal/daily/2026_12_11_signal_rain_catch_falling_fragments_in_their_matching_buffer_lanes.py",
+    "public_file": "daily/2026_12_11_signal_rain_catch_falling_fragments_in_their_matching_buffer_lanes.py"
+  },
+  {
     "date": "2026-12-10",
     "title": "Glow Bloom: Wake every coral polyp on the reef by touching one at a time",
     "file": "terminal/daily/2026_12_10_glow_bloom_wake_every_coral_polyp_on_the_reef_by_touching_one_at_a_ti.py",

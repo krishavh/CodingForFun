@@ -1,3 +1,4 @@
+- **2026-12-11** — Signal Rain: Catch falling fragments in their matching buffer lanes — `terminal/daily/2026_12_11_signal_rain_catch_falling_fragments_in_their_matching_buffer_lanes.py`
 - **2026-12-10** — Glow Bloom: Wake every coral polyp on the reef by touching one at a time — `terminal/daily/2026_12_10_glow_bloom_wake_every_coral_polyp_on_the_reef_by_touching_one_at_a_ti.py`
 - **2026-12-09** — Taper Tower: Stack swaying candles into a tower that reaches for the dark — `terminal/daily/2026_12_09_taper_tower_stack_swaying_candles_into_a_tower_that_reaches_for_the_d.py`
 - **2026-12-08** — Lantern Festival: Light every lantern before the night runs out — `terminal/daily/2026_12_08_lantern_festival_light_every_lantern_before_the_night_runs_out.py`
