@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "Glacier Drift: Slide across frozen lanes and gather every ember before you thaw",
+    "file": "terminal/daily/2026_12_12_glacier_drift_slide_across_frozen_lanes_and_gather_every_ember_before.py",
+    "public_file": "daily/2026_12_12_glacier_drift_slide_across_frozen_lanes_and_gather_every_ember_before.py"
+  },
+  {
     "date": "2026-12-11",
     "title": "Signal Rain: Catch falling fragments in their matching buffer lanes",
     "file": "terminal/daily/2026_12_11_signal_rain_catch_falling_fragments_in_their_matching_buffer_lanes.py",

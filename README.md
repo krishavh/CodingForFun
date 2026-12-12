@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-11 — Signal Rain: Catch falling fragments in their matching buffer lanes (`terminal/daily/2026_12_11_signal_rain_catch_falling_fragments_in_their_matching_buffer_lanes.py`)
+Latest: 2026-12-12 — Glacier Drift: Slide across frozen lanes and gather every ember before you thaw (`terminal/daily/2026_12_12_glacier_drift_slide_across_frozen_lanes_and_gather_every_ember_before.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->
