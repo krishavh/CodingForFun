@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "Lantern Vigil: Light every garden lamp, then find your way in the dark from memory",
+    "file": "terminal/daily/2026_12_13_lantern_vigil_light_every_garden_lamp_then_find_your_way_in_the_dark.py",
+    "public_file": "daily/2026_12_13_lantern_vigil_light_every_garden_lamp_then_find_your_way_in_the_dark.py"
+  },
+  {
     "date": "2026-12-12",
     "title": "Glacier Drift: Slide across frozen lanes and gather every ember before you thaw",
     "file": "terminal/daily/2026_12_12_glacier_drift_slide_across_frozen_lanes_and_gather_every_ember_before.py",
