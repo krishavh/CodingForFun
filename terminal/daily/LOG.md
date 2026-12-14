@@ -1,3 +1,4 @@
+- **2026-12-14** — Ember Brew: Deduce the hidden recipe from the smoke before the fire dies — `terminal/daily/2026_12_14_ember_brew_deduce_the_hidden_recipe_from_the_smoke_before_the_fire_di.py`
 - **2026-12-13** — Lantern Vigil: Light every garden lamp, then find your way in the dark from memory — `terminal/daily/2026_12_13_lantern_vigil_light_every_garden_lamp_then_find_your_way_in_the_dark.py`
 - **2026-12-12** — Glacier Drift: Slide across frozen lanes and gather every ember before you thaw — `terminal/daily/2026_12_12_glacier_drift_slide_across_frozen_lanes_and_gather_every_ember_before.py`
 - **2026-12-11** — Signal Rain: Catch falling fragments in their matching buffer lanes — `terminal/daily/2026_12_11_signal_rain_catch_falling_fragments_in_their_matching_buffer_lanes.py`

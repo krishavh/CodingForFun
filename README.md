@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-13 — Lantern Vigil: Light every garden lamp, then find your way in the dark from memory (`terminal/daily/2026_12_13_lantern_vigil_light_every_garden_lamp_then_find_your_way_in_the_dark.py`)
+Latest: 2026-12-14 — Ember Brew: Deduce the hidden recipe from the smoke before the fire dies (`terminal/daily/2026_12_14_ember_brew_deduce_the_hidden_recipe_from_the_smoke_before_the_fire_di.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->
