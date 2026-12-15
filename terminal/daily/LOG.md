@@ -1,3 +1,4 @@
+- **2026-12-15** — Vesper Glass: Glaze each leaded window from the counts on its edges — `terminal/daily/2026_12_15_vesper_glass_glaze_each_leaded_window_from_the_counts_on_its_edges.py`
 - **2026-12-14** — Ember Brew: Deduce the hidden recipe from the smoke before the fire dies — `terminal/daily/2026_12_14_ember_brew_deduce_the_hidden_recipe_from_the_smoke_before_the_fire_di.py`
 - **2026-12-13** — Lantern Vigil: Light every garden lamp, then find your way in the dark from memory — `terminal/daily/2026_12_13_lantern_vigil_light_every_garden_lamp_then_find_your_way_in_the_dark.py`
 - **2026-12-12** — Glacier Drift: Slide across frozen lanes and gather every ember before you thaw — `terminal/daily/2026_12_12_glacier_drift_slide_across_frozen_lanes_and_gather_every_ember_before.py`
