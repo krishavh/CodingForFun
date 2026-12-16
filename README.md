@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-15 — Vesper Glass: Glaze each leaded window from the counts on its edges (`terminal/daily/2026_12_15_vesper_glass_glaze_each_leaded_window_from_the_counts_on_its_edges.py`)
+Latest: 2026-12-16 — Tin Can Alley: Topple the fairground pyramid before the bell rings (`terminal/daily/2026_12_16_tin_can_alley_topple_the_fairground_pyramid_before_the_bell_rings.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->

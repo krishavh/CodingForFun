@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "Tin Can Alley: Topple the fairground pyramid before the bell rings",
+    "file": "terminal/daily/2026_12_16_tin_can_alley_topple_the_fairground_pyramid_before_the_bell_rings.py",
+    "public_file": "daily/2026_12_16_tin_can_alley_topple_the_fairground_pyramid_before_the_bell_rings.py"
+  },
+  {
     "date": "2026-12-15",
     "title": "Vesper Glass: Glaze each leaded window from the counts on its edges",
     "file": "terminal/daily/2026_12_15_vesper_glass_glaze_each_leaded_window_from_the_counts_on_its_edges.py",
