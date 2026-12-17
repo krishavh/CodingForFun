@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-16 — Tin Can Alley: Topple the fairground pyramid before the bell rings (`terminal/daily/2026_12_16_tin_can_alley_topple_the_fairground_pyramid_before_the_bell_rings.py`)
+Latest: 2026-12-17 — Nightbridge: Ferry every traveler across the gorge before the lantern gutters (`terminal/daily/2026_12_17_nightbridge_ferry_every_traveler_across_the_gorge_before_the_lantern.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->

@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "Nightbridge: Ferry every traveler across the gorge before the lantern gutters",
+    "file": "terminal/daily/2026_12_17_nightbridge_ferry_every_traveler_across_the_gorge_before_the_lantern.py",
+    "public_file": "daily/2026_12_17_nightbridge_ferry_every_traveler_across_the_gorge_before_the_lantern.py"
+  },
+  {
     "date": "2026-12-16",
     "title": "Tin Can Alley: Topple the fairground pyramid before the bell rings",
     "file": "terminal/daily/2026_12_16_tin_can_alley_topple_the_fairground_pyramid_before_the_bell_rings.py",
