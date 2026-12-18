@@ -1,3 +1,4 @@
+- **2026-12-18** — Brass Standard: Find the false coin before the mint opens — `terminal/daily/2026_12_18_brass_standard_find_the_false_coin_before_the_mint_opens.py`
 - **2026-12-17** — Nightbridge: Ferry every traveler across the gorge before the lantern gutters — `terminal/daily/2026_12_17_nightbridge_ferry_every_traveler_across_the_gorge_before_the_lantern.py`
 - **2026-12-16** — Tin Can Alley: Topple the fairground pyramid before the bell rings — `terminal/daily/2026_12_16_tin_can_alley_topple_the_fairground_pyramid_before_the_bell_rings.py`
 - **2026-12-15** — Vesper Glass: Glaze each leaded window from the counts on its edges — `terminal/daily/2026_12_15_vesper_glass_glaze_each_leaded_window_from_the_counts_on_its_edges.py`

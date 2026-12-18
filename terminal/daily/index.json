@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "Brass Standard: Find the false coin before the mint opens",
+    "file": "terminal/daily/2026_12_18_brass_standard_find_the_false_coin_before_the_mint_opens.py",
+    "public_file": "daily/2026_12_18_brass_standard_find_the_false_coin_before_the_mint_opens.py"
+  },
+  {
     "date": "2026-12-17",
     "title": "Nightbridge: Ferry every traveler across the gorge before the lantern gutters",
     "file": "terminal/daily/2026_12_17_nightbridge_ferry_every_traveler_across_the_gorge_before_the_lantern.py",
