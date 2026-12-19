@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-18 — Brass Standard: Find the false coin before the mint opens (`terminal/daily/2026_12_18_brass_standard_find_the_false_coin_before_the_mint_opens.py`)
+Latest: 2026-12-19 — Sundial Pass: Turn the mirrors before the sun sets: Bend a beam of light across three stone terraces (`terminal/daily/2026_12_19_sundial_pass_turn_the_mirrors_before_the_sun_sets_bend_a_beam_of_ligh.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->

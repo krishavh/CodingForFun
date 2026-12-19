@@ -1,3 +1,4 @@
+- **2026-12-19** — Sundial Pass: Turn the mirrors before the sun sets: Bend a beam of light across three stone terraces — `terminal/daily/2026_12_19_sundial_pass_turn_the_mirrors_before_the_sun_sets_bend_a_beam_of_ligh.py`
 - **2026-12-18** — Brass Standard: Find the false coin before the mint opens — `terminal/daily/2026_12_18_brass_standard_find_the_false_coin_before_the_mint_opens.py`
 - **2026-12-17** — Nightbridge: Ferry every traveler across the gorge before the lantern gutters — `terminal/daily/2026_12_17_nightbridge_ferry_every_traveler_across_the_gorge_before_the_lantern.py`
 - **2026-12-16** — Tin Can Alley: Topple the fairground pyramid before the bell rings — `terminal/daily/2026_12_16_tin_can_alley_topple_the_fairground_pyramid_before_the_bell_rings.py`
