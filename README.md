@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-19 — Sundial Pass: Turn the mirrors before the sun sets: Bend a beam of light across three stone terraces (`terminal/daily/2026_12_19_sundial_pass_turn_the_mirrors_before_the_sun_sets_bend_a_beam_of_ligh.py`)
+Latest: 2026-12-20 — Cobalt Quay: Shove the crates onto the weigh plates before the tide turns: Dockside Crate Push (`terminal/daily/2026_12_20_cobalt_quay_shove_the_crates_onto_the_weigh_plates_before_the_tide_tu.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->

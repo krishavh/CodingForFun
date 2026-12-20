@@ -1,3 +1,4 @@
+- **2026-12-20** — Cobalt Quay: Shove the crates onto the weigh plates before the tide turns: Dockside Crate Push — `terminal/daily/2026_12_20_cobalt_quay_shove_the_crates_onto_the_weigh_plates_before_the_tide_tu.py`
 - **2026-12-19** — Sundial Pass: Turn the mirrors before the sun sets: Bend a beam of light across three stone terraces — `terminal/daily/2026_12_19_sundial_pass_turn_the_mirrors_before_the_sun_sets_bend_a_beam_of_ligh.py`
 - **2026-12-18** — Brass Standard: Find the false coin before the mint opens — `terminal/daily/2026_12_18_brass_standard_find_the_false_coin_before_the_mint_opens.py`
 - **2026-12-17** — Nightbridge: Ferry every traveler across the gorge before the lantern gutters — `terminal/daily/2026_12_17_nightbridge_ferry_every_traveler_across_the_gorge_before_the_lantern.py`
