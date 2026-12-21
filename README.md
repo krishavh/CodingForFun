@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-20 — Cobalt Quay: Shove the crates onto the weigh plates before the tide turns: Dockside Crate Push (`terminal/daily/2026_12_20_cobalt_quay_shove_the_crates_onto_the_weigh_plates_before_the_tide_tu.py`)
+Latest: 2026-12-21 — Sky Lantern: Lob firework shells over the rooftops before midnight: Rooftop Mortar (`terminal/daily/2026_12_21_sky_lantern_lob_firework_shells_over_the_rooftops_before_midnight_roo.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->
