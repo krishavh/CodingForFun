@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-21 — Sky Lantern: Lob firework shells over the rooftops before midnight: Rooftop Mortar (`terminal/daily/2026_12_21_sky_lantern_lob_firework_shells_over_the_rooftops_before_midnight_roo.py`)
+Latest: 2026-12-22 — Copper Loom: Flip the crossovers so every wire lands on its mark: Switchboard Permutation (`terminal/daily/2026_12_22_copper_loom_flip_the_crossovers_so_every_wire_lands_on_its_mark_switc.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->
