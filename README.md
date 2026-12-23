@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-22 — Copper Loom: Flip the crossovers so every wire lands on its mark: Switchboard Permutation (`terminal/daily/2026_12_22_copper_loom_flip_the_crossovers_so_every_wire_lands_on_its_mark_switc.py`)
+Latest: 2026-12-23 — Tidewright: Lay drift arrows so one paper boat slips past the reef to the gate: Drift Channel (`terminal/daily/2026_12_23_tidewright_lay_drift_arrows_so_one_paper_boat_slips_past_the_reef_to.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->

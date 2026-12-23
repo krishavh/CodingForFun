@@ -1,3 +1,4 @@
+- **2026-12-23** — Tidewright: Lay drift arrows so one paper boat slips past the reef to the gate: Drift Channel — `terminal/daily/2026_12_23_tidewright_lay_drift_arrows_so_one_paper_boat_slips_past_the_reef_to.py`
 - **2026-12-22** — Copper Loom: Flip the crossovers so every wire lands on its mark: Switchboard Permutation — `terminal/daily/2026_12_22_copper_loom_flip_the_crossovers_so_every_wire_lands_on_its_mark_switc.py`
 - **2026-12-21** — Sky Lantern: Lob firework shells over the rooftops before midnight: Rooftop Mortar — `terminal/daily/2026_12_21_sky_lantern_lob_firework_shells_over_the_rooftops_before_midnight_roo.py`
 - **2026-12-20** — Cobalt Quay: Shove the crates onto the weigh plates before the tide turns: Dockside Crate Push — `terminal/daily/2026_12_20_cobalt_quay_shove_the_crates_onto_the_weigh_plates_before_the_tide_tu.py`
