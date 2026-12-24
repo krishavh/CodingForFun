@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-23 — Tidewright: Lay drift arrows so one paper boat slips past the reef to the gate: Drift Channel (`terminal/daily/2026_12_23_tidewright_lay_drift_arrows_so_one_paper_boat_slips_past_the_reef_to.py`)
+Latest: 2026-12-24 — Ember Square: Outflip the lamplighter on a six-by-six lantern board: Lantern Duel (`terminal/daily/2026_12_24_ember_square_outflip_the_lamplighter_on_a_six_by_six_lantern_board_la.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->

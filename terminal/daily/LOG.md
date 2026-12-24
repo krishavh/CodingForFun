@@ -1,3 +1,4 @@
+- **2026-12-24** — Ember Square: Outflip the lamplighter on a six-by-six lantern board: Lantern Duel — `terminal/daily/2026_12_24_ember_square_outflip_the_lamplighter_on_a_six_by_six_lantern_board_la.py`
 - **2026-12-23** — Tidewright: Lay drift arrows so one paper boat slips past the reef to the gate: Drift Channel — `terminal/daily/2026_12_23_tidewright_lay_drift_arrows_so_one_paper_boat_slips_past_the_reef_to.py`
 - **2026-12-22** — Copper Loom: Flip the crossovers so every wire lands on its mark: Switchboard Permutation — `terminal/daily/2026_12_22_copper_loom_flip_the_crossovers_so_every_wire_lands_on_its_mark_switc.py`
 - **2026-12-21** — Sky Lantern: Lob firework shells over the rooftops before midnight: Rooftop Mortar — `terminal/daily/2026_12_21_sky_lantern_lob_firework_shells_over_the_rooftops_before_midnight_roo.py`
