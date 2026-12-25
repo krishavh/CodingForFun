@@ -1,3 +1,4 @@
+- **2026-12-25** — Frostglass Canal: Slide one ice-barge to every lamp, then the dock: Slick Rink — `terminal/daily/2026_12_25_frostglass_canal_slide_one_ice_barge_to_every_lamp_then_the_dock_slic.py`
 - **2026-12-24** — Ember Square: Outflip the lamplighter on a six-by-six lantern board: Lantern Duel — `terminal/daily/2026_12_24_ember_square_outflip_the_lamplighter_on_a_six_by_six_lantern_board_la.py`
 - **2026-12-23** — Tidewright: Lay drift arrows so one paper boat slips past the reef to the gate: Drift Channel — `terminal/daily/2026_12_23_tidewright_lay_drift_arrows_so_one_paper_boat_slips_past_the_reef_to.py`
 - **2026-12-22** — Copper Loom: Flip the crossovers so every wire lands on its mark: Switchboard Permutation — `terminal/daily/2026_12_22_copper_loom_flip_the_crossovers_so_every_wire_lands_on_its_mark_switc.py`

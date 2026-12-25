@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-24 — Ember Square: Outflip the lamplighter on a six-by-six lantern board: Lantern Duel (`terminal/daily/2026_12_24_ember_square_outflip_the_lamplighter_on_a_six_by_six_lantern_board_la.py`)
+Latest: 2026-12-25 — Frostglass Canal: Slide one ice-barge to every lamp, then the dock: Slick Rink (`terminal/daily/2026_12_25_frostglass_canal_slide_one_ice_barge_to_every_lamp_then_the_dock_slic.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->
