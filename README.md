@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-25 — Frostglass Canal: Slide one ice-barge to every lamp, then the dock: Slick Rink (`terminal/daily/2026_12_25_frostglass_canal_slide_one_ice_barge_to_every_lamp_then_the_dock_slic.py`)
+Latest: 2026-12-26 — Brass Die, Iron Nerve: Out-press the cellar automaton on two brass dice: Cinder Vault (`terminal/daily/2026_12_26_brass_die_iron_nerve_out_press_the_cellar_automaton_on_two_brass_dice.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->
