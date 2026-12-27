@@ -1,3 +1,4 @@
+- **2026-12-27** — Slake Cistern: Three Jars, One Measure — `terminal/daily/2026_12_27_slake_cistern_three_jars_one_measure.py`
 - **2026-12-26** — Brass Die, Iron Nerve: Out-press the cellar automaton on two brass dice: Cinder Vault — `terminal/daily/2026_12_26_brass_die_iron_nerve_out_press_the_cellar_automaton_on_two_brass_dice.py`
 - **2026-12-25** — Frostglass Canal: Slide one ice-barge to every lamp, then the dock: Slick Rink — `terminal/daily/2026_12_25_frostglass_canal_slide_one_ice_barge_to_every_lamp_then_the_dock_slic.py`
 - **2026-12-24** — Ember Square: Outflip the lamplighter on a six-by-six lantern board: Lantern Duel — `terminal/daily/2026_12_24_ember_square_outflip_the_lamplighter_on_a_six_by_six_lantern_board_la.py`

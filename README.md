@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-26 — Brass Die, Iron Nerve: Out-press the cellar automaton on two brass dice: Cinder Vault (`terminal/daily/2026_12_26_brass_die_iron_nerve_out_press_the_cellar_automaton_on_two_brass_dice.py`)
+Latest: 2026-12-27 — Slake Cistern: Three Jars, One Measure (`terminal/daily/2026_12_27_slake_cistern_three_jars_one_measure.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->
