@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-27 — Slake Cistern: Three Jars, One Measure (`terminal/daily/2026_12_27_slake_cistern_three_jars_one_measure.py`)
+Latest: 2026-12-28 — Cairn Toll: Lift stones from the piles, but never the last one: Misere Stone Count (`terminal/daily/2026_12_28_cairn_toll_lift_stones_from_the_piles_but_never_the_last_one_misere_s.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->
