@@ -5,11 +5,10 @@
 #!/usr/bin/env python3
 """CAIRN TOLL - a misere stone game against the bridge keeper.
 
-Stones are stacked in cairns beside a toll bridge. On each turn a player
-lifts stones from ONE cairn - any number, from one stone up to the whole
-pile. The player who lifts the very last stone of all must carry it over
-the bridge and pays the toll. So do not be the one who takes the last
-stone. Leave stones in a shape the keeper can not escape.
+Stones sit in cairns by a toll bridge. Each turn you lift stones from
+ONE cairn, any number, from one stone up to the whole pile. The player
+who lifts the very last stone of all must carry it over the bridge and
+pays the toll. So leave stones in a shape the keeper cannot escape.
 
   turn format:  <cairn> <stones>     e.g.  2 3   lifts 3 stones from cairn 2
   r   reset the cairns of this level      q   walk away
@@ -30,7 +29,10 @@ LEVELS = (
     ((1, 3, 5, 7, 9), 0.0),
 )
 
-RULE = __doc__.split("\n\n", 1)[1].split("\n")[0]
+RULE = ("Stones sit in cairns by a toll bridge. Each turn you lift stones "
+        "from ONE cairn, any number. The player who lifts the very last "
+        "stone of all pays the toll. So leave stones in the shape the "
+        "keeper cannot escape.")
 
 
 def say(msg):
