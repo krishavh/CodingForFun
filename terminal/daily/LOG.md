@@ -1,3 +1,4 @@
+- **2026-12-29** — Tramyard: Slide the parked carriages so the red night tram reaches the gate — `terminal/daily/2026_12_29_tramyard_slide_the_parked_carriages_so_the_red_night_tram_reaches_the.py`
 - **2026-12-28** — Cairn Toll: Lift stones from the piles, but never the last one: Misere Stone Count — `terminal/daily/2026_12_28_cairn_toll_lift_stones_from_the_piles_but_never_the_last_one_misere_s.py`
 - **2026-12-27** — Slake Cistern: Three Jars, One Measure — `terminal/daily/2026_12_27_slake_cistern_three_jars_one_measure.py`
 - **2026-12-26** — Brass Die, Iron Nerve: Out-press the cellar automaton on two brass dice: Cinder Vault — `terminal/daily/2026_12_26_brass_die_iron_nerve_out_press_the_cellar_automaton_on_two_brass_dice.py`
