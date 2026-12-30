@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-29 — Tramyard: Slide the parked carriages so the red night tram reaches the gate (`terminal/daily/2026_12_29_tramyard_slide_the_parked_carriages_so_the_red_night_tram_reaches_the.py`)
+Latest: 2026-12-30 — Cross Vigil: Hop one lit stone over its neighbour until a single lamp is left: Lantern Yard: 33 stones, one dark socket, clear the yard to one (`terminal/daily/2026_12_30_cross_vigil_hop_one_lit_stone_over_its_neighbour_until_a_single_lamp.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->

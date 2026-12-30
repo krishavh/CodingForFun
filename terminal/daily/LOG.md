@@ -1,3 +1,4 @@
+- **2026-12-30** — Cross Vigil: Hop one lit stone over its neighbour until a single lamp is left: Lantern Yard: 33 stones, one dark socket, clear the yard to one — `terminal/daily/2026_12_30_cross_vigil_hop_one_lit_stone_over_its_neighbour_until_a_single_lamp.py`
 - **2026-12-29** — Tramyard: Slide the parked carriages so the red night tram reaches the gate — `terminal/daily/2026_12_29_tramyard_slide_the_parked_carriages_so_the_red_night_tram_reaches_the.py`
 - **2026-12-28** — Cairn Toll: Lift stones from the piles, but never the last one: Misere Stone Count — `terminal/daily/2026_12_28_cairn_toll_lift_stones_from_the_piles_but_never_the_last_one_misere_s.py`
 - **2026-12-27** — Slake Cistern: Three Jars, One Measure — `terminal/daily/2026_12_27_slake_cistern_three_jars_one_measure.py`
