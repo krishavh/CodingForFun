@@ -1,3 +1,4 @@
+- **2027-01-01** — Copper Abacus: Four beads to make twenty-four: Cellar Counting Desk — `terminal/daily/2027_01_01_copper_abacus_four_beads_to_make_twenty_four_cellar_counting_desk.py`
 - **2026-12-31** — Quay Tally: Weigh twelve sealed crates three times to find the heavy one: Customs Dock: a hidden ingot, two pans, no peeking — `terminal/daily/2026_12_31_quay_tally_weigh_twelve_sealed_crates_three_times_to_find_the_heavy_o.py`
 - **2026-12-30** — Cross Vigil: Hop one lit stone over its neighbour until a single lamp is left: Lantern Yard: 33 stones, one dark socket, clear the yard to one — `terminal/daily/2026_12_30_cross_vigil_hop_one_lit_stone_over_its_neighbour_until_a_single_lamp.py`
 - **2026-12-29** — Tramyard: Slide the parked carriages so the red night tram reaches the gate — `terminal/daily/2026_12_29_tramyard_slide_the_parked_carriages_so_the_red_night_tram_reaches_the.py`

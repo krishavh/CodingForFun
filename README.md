@@ -81,6 +81,6 @@ python3 terminal/dungeon_dash.py
 **Belltower Siege: Wave Defense** — 2026-09-14 — `terminal/daily/2026_09_14_belltower_siege_wave_defense.py`
 
 <!-- DAILY_DROP_START -->
-Latest: 2026-12-31 — Quay Tally: Weigh twelve sealed crates three times to find the heavy one: Customs Dock: a hidden ingot, two pans, no peeking (`terminal/daily/2026_12_31_quay_tally_weigh_twelve_sealed_crates_three_times_to_find_the_heavy_o.py`)
+Latest: 2027-01-01 — Copper Abacus: Four beads to make twenty-four: Cellar Counting Desk (`terminal/daily/2027_01_01_copper_abacus_four_beads_to_make_twenty_four_cellar_counting_desk.py`)
 See `terminal/daily/LOG.md` for history.
 <!-- DAILY_DROP_END -->
